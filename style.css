@@ -1,0 +1,102 @@
+/* body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    font-family: cursive;
+    background-color: slateblue;
+}
+.calander-container{
+background-color: white;
+width: 300px;
+text-align: center;
+border-radius:10px ;
+box-shadow: 0 4px 8px rgba(0,0,0,.3);
+overflow: hidden;
+}
+
+.month-name{
+margin: 0;
+background-color: orangered;
+color: white;
+padding: 10px;
+font-size: 30px;
+font-weight: bold;
+
+}
+
+.day-name{
+    font-size: 20px;
+    color: darkgray;
+}
+
+.day-number{
+font-size: 80px;
+margin: 0;
+font-weight: bold;
+}
+
+.year{
+    margin: 20px 0;
+    font-size: 20px;
+    color: darkgray;
+    font-family: 500;
+} */
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #0c4094;
+    font-family: Arial;
+  }
+  
+  .calendar {
+    background: rgb(255, 255, 255);
+    width: 320px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,.4);
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .header h2 {
+    margin: 0;
+  }
+  
+  button {
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  
+  .weekdays, .days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    margin-top: 10px;
+    color: green;
+  }
+  
+  .weekdays div {
+    font-weight: bold;
+  }
+  
+  .days div {
+    padding: 10px;
+    margin: 3px;
+    border-radius: 5px;
+  }
+  
+  .today {
+    background: orange;
+    color: white;
+  }
+  
